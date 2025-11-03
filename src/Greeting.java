@@ -1,4 +1,4 @@
-package PACKAGE_NAME;
-
-public interface Greeting {
-}
+public interface Greeting
+{
+    void sayHello();
+}// end interface

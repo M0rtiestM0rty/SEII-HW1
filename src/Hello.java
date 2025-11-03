@@ -1,16 +1,15 @@
 public class Hello implements Greeting
 {
-    public static void sayHello()
+    public void sayHello()
     {
         System.out.println("Hello");
     }// end sayHello
 }// end Hello
-
-public class Main
+class test
 {
     public static void main(String [] args)
     {
         Greeting greeting = new Hello();
         greeting.sayHello();
     }//end main
-}// end testing Main
+}// end test
